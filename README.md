@@ -1,25 +1,21 @@
-![TDestroyer](https://github.com/fuckyoustan/Ultimate-Thermal-Destroyer/blob/main/banner.jpg?raw=true)
+# Ultimate Thermal Destroyer
 
-# 💥 Ultimate Thermal Destroyer
-This is a Magisk module for users who are tired of playing safe. **Ultimate Thermal Destroyer** annihilates every bit of thermal throttling, letting your CPU and GPU unleash their full potential. Think of it like ripping off the governor’s leash and letting your hardware go full berserk mode. 🐉🔥
+Magisk / KernelSU / APatch module with a WebUI for device-specific thermal controls and optional kernel/power tweaks.
 
-## 🚀 Features
-This module’s script performs the following thermal-obliterating tasks:
+## WebUI
 
-- ❌ **Kills All Thermal Services**
-- 🧨 **Resets All Thermal-Related Properties** 
-- 🥶 **Disables Thermal Zones and Cooling Devices**
-- 🔓 **Unlocks GPU Performance**
-- 🧠 **Maxes Out CPU Frequencies**
-- 🛡️ **Disables Thermal Protections**
-- 🧬 **Overrides TZCPU Configs**
+Open the module's WebUI from your root manager. The interface includes:
 
-## ⚠️ BIG WARNING
-- THIS MODULE KILLS YOUR DEVICE'S TEMP PROTECTION.
-- RISK OF OVERHEATING, MELTING YOUR GUTS, OR TURNING YOUR BATTERY INTO A BALLOON
-- IS 100% ON YOU, BUDDY.
-- USE WISELY AND KEEP AN EYE ON YOUR TEMPS, YOU’VE BEEN WARNED!
+- **Home:** device details, battery temperature, and an activity log.
+- **Thermal:** scan and control detected thermal init services, matching HAL/config files, and thermal zones individually or by category.
+- **Settings:** enable/disable the boot-time kernel and power tweak group and adjust supported WebUI preferences.
 
-## 🏁 Final Words
-If you’re the kind of person who thinks "safe" is just another word for slow, **Ultimate Thermal Destroyer** is your new best friend.
-Now go forth and *unleash hell*. 💀⚔️
+WebUI commands are handled by `service.sh webui`; no separate helper script is needed. Thermal service/HAL/config/zone controls are **not applied automatically at boot**. They only run when requested in the WebUI. Actions run in a background worker, with progress reported in the interface. HAL/config “Disable” uses a bind mount of an empty module file over a matching file; “Restore” unmounts it. Service controls use Android init start/stop. Zone control is offered only when that zone has a writable `mode` node. Device vendors use different names and interfaces, so the scan cannot detect every implementation, and some kernels do not support restoring a change until reboot.
+
+Kernel & Power Tweaks default to enabled and run after Android reports boot complete. They write only to specific existing nodes for power-supply limits, GPU/CPU performance, PPM and MediaTek TZCPU overrides. Availability and accepted values vary by device. Disabling the setting prevents applying this group on the next boot; it cannot reliably restore values already written to kernel nodes during the current boot.
+
+## Important safety warning
+
+This module can weaken or disable thermal throttling and other device protections. A phone may overheat, become unstable, suffer permanent damage, or present a battery/fire hazard. Do not use it unattended or while charging, keep a close eye on temperatures, and be prepared to reboot or uninstall the module. **Use at your own risk.**
+
+The WebUI deliberately does not change battery sensor readings or blindly chmod every thermal sysfs node. Controls that the device does not expose are unavailable or may fail without changing anything.

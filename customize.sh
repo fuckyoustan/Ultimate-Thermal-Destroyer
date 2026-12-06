@@ -47,5 +47,15 @@ fi
 ui_print "- Installation using ${ROOT_METHOD} (${ROOT_VERSION})"
 sleep 0.5
 ui_print "- Setting Executable Permissions"
+set_perm "$MODPATH/service.sh" 0 0 0755
+set_perm_recursive "$MODPATH/webroot" 0 0 0755 0644
+mkdir -p "$MODPATH/.state"
+set_perm "$MODPATH/.state" 0 0 0755
+[ -f "$MODPATH/.state/settings.conf" ] || printf 'KERNEL_TWEAKS=1\nSPOOF_BATT=0\nMONET_THEME=0\nFULLSCREEN=0\n' > "$MODPATH/.state/settings.conf"
+[ -f "$MODPATH/.state/activity.log" ] || : > "$MODPATH/.state/activity.log"
+[ -f "$MODPATH/.state/empty" ] || : > "$MODPATH/.state/empty"
+set_perm "$MODPATH/.state/settings.conf" 0 0 0644
+set_perm "$MODPATH/.state/activity.log" 0 0 0644
+set_perm "$MODPATH/.state/empty" 0 0 0644
 sleep 0.5
 ui_print "- Successfull at $(date "+%d, %b - %H:%M %Z") !!"
