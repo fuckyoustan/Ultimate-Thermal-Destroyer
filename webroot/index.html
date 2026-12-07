@@ -10,7 +10,7 @@
     :root{--bg:#0b0d11;--surface:#13161d;--container:#1b1f29;--high:#252a37;--primary:#ffb4a9;--on-primary:#561e16;--pc:#73342a;--onpc:#ffdad4;--secondary:#e7bdb6;--tertiary:#a6eece;--tc:#174e39;--ontc:#c2ffea;--text:#e4e2e8;--muted:#c4c6d0;--outline:#8e9099;--line:#343844;--xl:26px;--lg:18px;--pill:999px}
     *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;margin:0;padding:0}body{font-family:Roboto,system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);padding:16px 16px 96px;line-height:1.45}button,input{font:inherit}button{cursor:pointer;color:inherit}.page{display:none;animation:appear .18s ease}.page.active{display:block}@keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
     .header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 0 14px}.header h1{color:var(--primary);font-size:25px;letter-spacing:-.5px}.header p{font-size:12px;color:var(--muted)}.banner{height:170px;position:relative;overflow:hidden;border-radius:var(--xl);margin-bottom:14px;background:linear-gradient(135deg,#73342a,#252a37)}.banner img{width:100%;height:100%;object-fit:cover}.banner-overlay{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:end;padding:18px;background:linear-gradient(0deg,#0b0d11e8,transparent 75%)}.banner-overlay span{font-size:11px;color:var(--primary);font-weight:800;letter-spacing:.6px}.banner-overlay h2{font-size:22px;color:white}.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-bottom:14px}.card{background:var(--container);border-radius:var(--xl);padding:16px;margin-bottom:14px}.stat{min-height:112px}.stat.accent{background:var(--pc);color:var(--onpc)}.label,.card-title{font-size:12px;font-weight:800;letter-spacing:.5px;text-transform:uppercase}.label{opacity:.85}.value{font-size:27px;font-weight:800;margin-top:7px}.sub{font-size:11px;opacity:.8}.card-title{color:var(--primary);display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.info{padding:11px;background:var(--high);border-radius:15px;min-width:0}.info.full{grid-column:span 2}.info small{display:block;color:var(--muted);font-size:11px}.info strong{font-size:13px;word-break:break-word}.log{background:#090b0e;border:1px solid var(--line);border-radius:15px;padding:11px;color:var(--tertiary);font:11px/1.5 monospace;white-space:pre-wrap;max-height:190px;overflow:auto;word-break:break-word}.mini,.pill{border:0;border-radius:var(--pill);font-size:11px;font-weight:750;padding:8px 13px;background:var(--high)}.mini.primary,.pill{background:var(--pc);color:var(--onpc)}.support{display:flex;gap:9px}.support a{flex:1;text-align:center;text-decoration:none;padding:11px;border-radius:var(--pill);background:var(--pc);color:var(--onpc);font-weight:700;font-size:12px}
-    .search{width:100%;border:1px solid var(--line);border-radius:var(--pill);padding:13px 17px;background:var(--container);color:var(--text);outline:none;margin-bottom:11px}.search:focus{border-color:var(--primary)}.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:11px}.chip{border:0;border-radius:var(--pill);padding:10px 4px;background:var(--container);color:var(--muted);font-size:12px;font-weight:750}.chip.active{background:var(--primary);color:var(--on-primary)}.bulk{display:flex;align-items:center;justify-content:space-between;gap:7px;background:var(--container);padding:10px 12px;border-radius:16px;margin-bottom:11px}.bulk span{font-size:11px;font-weight:700;color:var(--muted)}.bulk-actions{display:flex;gap:5px}.list{display:flex;flex-direction:column;gap:9px}.item{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--container);border-radius:17px;padding:13px 14px}.item.inactive{background:var(--surface);border:1px solid var(--pc)}.meta{min-width:0;flex:1}.title{font-size:13px;font-weight:750;word-break:break-all}.path{font-size:10px;color:var(--muted);word-break:break-all;margin-top:2px}.badges{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}.badge{font-size:9px;font-weight:800;padding:3px 7px;border-radius:var(--pill);text-transform:uppercase;background:var(--high);color:var(--secondary)}.badge.on{background:var(--tc);color:var(--ontc)}.badge.off{background:var(--pc);color:var(--onpc)}.action{flex-shrink:0;border:0;border-radius:var(--pill);padding:9px 13px;font-size:11px;font-weight:800;background:var(--primary);color:var(--on-primary)}.action.restore{background:var(--high);color:var(--text)}.action:disabled,.mini:disabled{opacity:.45;pointer-events:none}.empty{text-align:center;padding:35px 12px;color:var(--muted);font-size:13px}.warning{border:1px solid #8a5b34;background:#30251d;color:#ffdbb8;border-radius:16px;padding:12px;font-size:12px;margin-bottom:13px}.setting{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--container);border-radius:var(--xl);padding:15px;margin-bottom:11px}.setting h3{font-size:14px}.setting p{font-size:11px;color:var(--muted);margin-top:3px}.switch{width:52px;height:31px;position:relative;flex-shrink:0}.switch input{opacity:0;width:0;height:0}.slider{position:absolute;inset:0;border:2px solid var(--outline);border-radius:var(--pill);background:var(--high)}.slider:before{content:"";position:absolute;width:15px;height:15px;left:6px;bottom:6px;background:var(--outline);border-radius:50%;transition:.2s}.switch input:checked+.slider{background:var(--primary);border-color:var(--primary)}.switch input:checked+.slider:before{transform:translateX(20px) scale(1.3);background:var(--on-primary)}.nav{position:fixed;z-index:10;bottom:0;left:0;right:0;background:var(--container);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);padding:8px 12px 12px}.nav button{display:flex;align-items:center;flex-direction:column;gap:3px;border:0;background:none;color:var(--muted);font-size:11px;font-weight:700}.nav button.active{color:var(--text)}.nav i{font-style:normal;padding:3px 18px;border-radius:var(--pill);font-size:19px}.nav button.active i{background:var(--pc);color:var(--onpc)}.list.busy .action{opacity:.45;pointer-events:none}
+    .search{width:100%;border:1px solid var(--line);border-radius:var(--pill);padding:13px 17px;background:var(--container);color:var(--text);outline:none;margin-bottom:11px}.search:focus{border-color:var(--primary)}.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:11px}.chip{border:0;border-radius:var(--pill);padding:10px 4px;background:var(--container);color:var(--muted);font-size:12px;font-weight:750}.chip.active{background:var(--primary);color:var(--on-primary)}.bulk{display:flex;align-items:center;justify-content:space-between;gap:7px;background:var(--container);padding:10px 12px;border-radius:16px;margin-bottom:11px}.bulk span{font-size:11px;font-weight:700;color:var(--muted)}.bulk-actions{display:flex;gap:5px}.cache-line{font-size:11px;color:var(--muted);margin:-3px 0 10px;min-height:16px}.list{display:flex;flex-direction:column;gap:9px}.item{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--container);border-radius:17px;padding:13px 14px}.item.inactive{background:var(--surface);border:1px solid var(--pc)}.meta{min-width:0;flex:1}.title{font-size:13px;font-weight:750;word-break:break-all}.path{font-size:10px;color:var(--muted);word-break:break-all;margin-top:2px}.badges{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}.badge{font-size:9px;font-weight:800;padding:3px 7px;border-radius:var(--pill);text-transform:uppercase;background:var(--high);color:var(--secondary)}.badge.on{background:var(--tc);color:var(--ontc)}.badge.off{background:var(--pc);color:var(--onpc)}.action{flex-shrink:0;border:0;border-radius:var(--pill);padding:9px 13px;font-size:11px;font-weight:800;background:var(--primary);color:var(--on-primary)}.action.restore{background:var(--high);color:var(--text)}.action:disabled,.mini:disabled{opacity:.45;pointer-events:none}.empty{text-align:center;padding:35px 12px;color:var(--muted);font-size:13px}.warning,.notice{border:1px solid #8a5b34;background:#30251d;color:#ffdbb8;border-radius:16px;padding:12px;font-size:12px;margin-bottom:13px}.notice{border-color:#6a5630;background:#29251a}.notice[hidden]{display:none}.setting{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--container);border-radius:var(--xl);padding:15px;margin-bottom:11px}.setting h3{font-size:14px}.setting p{font-size:11px;color:var(--muted);margin-top:3px}.switch{width:52px;height:31px;position:relative;flex-shrink:0}.switch input{opacity:0;width:0;height:0}.slider{position:absolute;inset:0;border:2px solid var(--outline);border-radius:var(--pill);background:var(--high)}.slider:before{content:"";position:absolute;width:15px;height:15px;left:6px;bottom:6px;background:var(--outline);border-radius:50%;transition:.2s}.switch input:checked+.slider{background:var(--primary);border-color:var(--primary)}.switch input:checked+.slider:before{transform:translateX(20px) scale(1.3);background:var(--on-primary)}.nav{position:fixed;z-index:10;bottom:0;left:0;right:0;background:var(--container);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);padding:8px 12px 12px}.nav button{display:flex;align-items:center;flex-direction:column;gap:3px;border:0;background:none;color:var(--muted);font-size:11px;font-weight:700}.nav button.active{color:var(--text)}.nav i{font-style:normal;padding:3px 18px;border-radius:var(--pill);font-size:19px}.nav button.active i{background:var(--pc);color:var(--onpc)}.list.busy .action{opacity:.45;pointer-events:none}
   </style>
 </head>
 <body>
@@ -22,12 +22,14 @@
     <div class="card"><div class="card-title">Support & Community</div><div class="support"><a href="https://github.com/fuckyoustan/Ultimate-Thermal-Destroyer">GitHub Source</a><a href="https://t.me/">Telegram</a></div></div>
   </section>
   <section id="page-thermal" class="page">
-    <div class="header"><div><h1>Thermal Control</h1><p>Service, HAL, config & thermal zone</p></div><button class="mini" id="scan" onclick="loadThermal(true)">Scan</button></div>
+    <div class="header"><div><h1>Thermal Control</h1><p>Service, HAL, config & thermal zone</p></div><button class="mini" id="scan" onclick="startScan(true)">Scan</button></div>
+    <div class="cache-line" id="cacheInfo">Belum ada cache pemindaian.</div>
     <div class="warning">Mematikan proteksi termal dapat menyebabkan panas berlebih, kerusakan perangkat, atau kebakaran baterai. Gunakan kontrol ini dengan risiko sendiri; zona hanya dapat diubah bila kernel mendukung mode writable.</div>
     <input id="search" class="search" placeholder="Cari service, path HAL/config, atau zone..." oninput="render()">
     <div class="tabs"><button class="chip active" onclick="setCat('service',this)">Service</button><button class="chip" onclick="setCat('hal',this)">HAL</button><button class="chip" onclick="setCat('config',this)">Config</button><button class="chip" onclick="setCat('zone',this)">Zone</button></div>
     <div class="bulk"><span id="summary">Belum dipindai</span><div class="bulk-actions"><button class="mini primary" id="bulkOff" onclick="bulkAction(true)">Disable All</button><button class="mini" id="bulkOn" onclick="bulkAction(false)">Enable All</button></div></div>
-    <div class="list" id="list"><div class="empty">Tekan Scan untuk mendeteksi komponen termal.</div></div>
+    <div class="notice" id="zoneNotice" hidden></div>
+    <div class="list" id="list"><div class="empty">Memuat cache pemindaian...</div></div>
   </section>
   <section id="page-setting" class="page">
     <div class="header"><div><h1>Settings</h1><p>Pengaturan modul dan tampilan WebUI</p></div></div>
@@ -41,67 +43,170 @@
 <script>
 'use strict';
 const SERVICE='/data/adb/modules/TDestroyer/service.sh';
-let data={services:[],files:[],zones:[]},cat='service',loaded=0,busy=false,renderTimer,renderToken=0;
+let data={services:[],files:[],zones:[]},cat='service',homeLoadedAt=0,thermalLoadedAt=0,busy=false,renderTimer,renderToken=0;
+let thermalFetchPromise=null,thermalOpening=false,scanStarting=false,scanRunning=false,scanPollPromise=null;
 const $=id=>document.getElementById(id);
 function shq(value){return "'"+String(value).replace(/'/g,"'\\''")+"'"}
 function esc(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function sleep(ms){return new Promise(resolve=>setTimeout(resolve,ms))}
 function exec(command,timeout=60000){return new Promise((resolve,reject)=>{if(typeof ksu==='undefined'||typeof ksu.exec!=='function'){reject('KernelSU WebUI API tidak tersedia');return}const cb='td_'+Date.now()+'_'+Math.random().toString(36).slice(2);let done=false;const timer=setTimeout(()=>{if(!done){done=true;delete window[cb];reject('Timeout')}},timeout);window[cb]=(code,out,err)=>{if(done)return;done=true;clearTimeout(timer);delete window[cb];code===0?resolve(out):reject(err||'Exit code '+code)};try{ksu.exec(command,'{}',cb)}catch(e){clearTimeout(timer);delete window[cb];reject(String(e))}})}
-function parseJson(raw){const text=String(raw),start=text.indexOf('{');if(start<0)throw Error('Respons helper tidak valid');return JSON.parse(text.slice(start))}
+function parseJson(raw){const text=String(raw),start=text.indexOf('{');if(start<0)throw Error('Respons service tidak valid');return JSON.parse(text.slice(start))}
 function toast(msg){if(typeof ksu!=='undefined'&&typeof ksu.toast==='function')ksu.toast(msg);else alert(msg)}
 function pageActive(name){return $('page-'+name).classList.contains('active')}
-function switchPage(name,button){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$('page-'+name).classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));button.classList.add('active');window.scrollTo(0,0);if(name==='home')loadHome(false);if(name==='thermal'&&Date.now()-loaded>20000)loadThermal(false)}
-async function loadHome(force=true){try{if(!force&&Date.now()-loaded<8000)return;const d=parseJson(await exec('sh '+shq(SERVICE)+' webui home',30000));$('devModel').textContent=[d.device.brand,d.device.model].filter(Boolean).join(' ')||'-';$('devBoard').textContent=[d.device.board,d.device.codename?'('+d.device.codename+')':''].filter(Boolean).join(' ')||'-';$('devAndroid').textContent=d.device.android||'-';$('devRoot').textContent=d.device.root||'-';$('devKernel').textContent=d.device.kernel||'-';$('devTemp').textContent=d.device.batt_temp||'-';$('tempVal').textContent=d.device.batt_temp&&d.device.batt_temp!=='-'?d.device.batt_temp.replace(/\s/g,''):'--°C';$('logBox').textContent=d.log||'Belum ada log.';const s=d.settings||{};$('optKernelTweaks').checked=s.kernel_tweaks===1;$('optSpoofBatt').checked=s.spoof_batt===1;$('optMonet').checked=s.monet_theme===1;$('optFullscreen').checked=s.fullscreen===1;applyMonet(s.monet_theme===1);if(typeof ksu!=='undefined'&&typeof ksu.fullScreen==='function')ksu.fullScreen(s.fullscreen===1);loaded=Date.now();if(data.services.length||data.files.length||data.zones.length)telemetry()}catch(e){$('logBox').textContent='Error: '+e}}
+function switchPage(name,button){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$('page-'+name).classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));button.classList.add('active');window.scrollTo(0,0);if(name==='home')loadHome(false);if(name==='thermal')openThermal()}
+function cacheLabel(){
+  if(!thermalLoadedAt)return 'Belum ada cache pemindaian. Tekan Scan untuk memindai.';
+  const age=Math.max(0,Math.floor(Date.now()/1000-thermalLoadedAt/1000));
+  if(age<10)return 'Cache: baru dipindai';
+  if(age<60)return `Cache: ${age} detik lalu`;
+  if(age<3600)return `Cache: ${Math.floor(age/60)} menit lalu`;
+  if(age<86400)return `Cache: ${Math.floor(age/3600)} jam lalu`;
+  return `Cache: ${Math.floor(age/86400)} hari lalu`;
+}
+function setCacheInfo(text=null,force=false){if(pageActive('thermal')||force)$('cacheInfo').textContent=text===null?cacheLabel():text}
+function phaseLabel(phase){return ({services:'thermal service',files:'HAL / config',zones:'thermal zone'})[phase]||'subsistem thermal'}
+function syncScanButton(){const locked=scanStarting||scanRunning||busy;$('scan').disabled=locked;$('scan').textContent=locked?'Scanning...':'Scan'}
+function setScanUI(on,phase){
+  scanRunning=Boolean(on);
+  syncScanButton();
+  if(on)setCacheInfo(`Memindai ${phaseLabel(phase)}... cache lama tetap ditampilkan.`);
+  else if(pageActive('thermal'))setCacheInfo(cacheLabel());
+}
+async function loadHome(force=true){
+  try{
+    if(!force&&homeLoadedAt&&Date.now()-homeLoadedAt<8000)return;
+    const d=parseJson(await exec('sh '+shq(SERVICE)+' webui home',30000));
+    $('devModel').textContent=[d.device.brand,d.device.model].filter(Boolean).join(' ')||'-';
+    $('devBoard').textContent=[d.device.board,d.device.codename?'('+d.device.codename+')':''].filter(Boolean).join(' ')||'-';
+    $('devAndroid').textContent=d.device.android||'-';$('devRoot').textContent=d.device.root||'-';
+    $('devKernel').textContent=d.device.kernel||'-';$('devTemp').textContent=d.device.batt_temp||'-';
+    $('tempVal').textContent=d.device.batt_temp&&d.device.batt_temp!=='-'?d.device.batt_temp.replace(/\s/g,''):'--°C';
+    $('logBox').textContent=d.log||'Belum ada log.';
+    const s=d.settings||{};$('optKernelTweaks').checked=s.kernel_tweaks===1;$('optSpoofBatt').checked=s.spoof_batt===1;
+    $('optMonet').checked=s.monet_theme===1;$('optFullscreen').checked=s.fullscreen===1;
+    applyMonet(s.monet_theme===1);
+    if(typeof ksu!=='undefined'&&typeof ksu.fullScreen==='function')ksu.fullScreen(s.fullscreen===1);
+    homeLoadedAt=Date.now();
+    if(!thermalLoadedAt)fetchThermalCache().catch(()=>{});
+  }catch(e){$('logBox').textContent='Error: '+e}
+}
 function telemetry(){$('daemonVal').textContent=data.services.filter(x=>x.status==='running').length;$('mountedVal').textContent=data.files.filter(x=>x.mounted===1).length+' HAL/config mounted'}
 async function refreshTemp(){try{const raw=(await exec('cat /sys/class/power_supply/battery/temp 2>/dev/null || true',8000)).trim(),n=parseInt(raw,10);if(Number.isFinite(n)&&n>0){const value=(n>100?(n/10).toFixed(1):n.toFixed(1))+'°C';$('tempVal').textContent=value;$('devTemp').textContent=value}}catch(_){}}
-async function loadThermal(manual=false){if(busy)return;const button=$('scan');button.disabled=true;button.textContent='Scanning...';if(!data.services.length&&!data.files.length&&!data.zones.length)$('list').innerHTML='<div class="empty">Memindai subsistem thermal...</div>';try{const d=parseJson(await exec('sh '+shq(SERVICE)+' webui thermal',120000));data={services:d.services||[],files:d.files||[],zones:(d.zones||[]).sort((a,b)=>(parseInt(a.name.replace(/\D/g,''),10)||0)-(parseInt(b.name.replace(/\D/g,''),10)||0))};telemetry();render();if(manual)toast('Pemindaian selesai')}catch(e){$('list').innerHTML='<div class="empty">Gagal memindai: '+esc(e)+'</div>'}finally{button.disabled=false;button.textContent='Scan'}}
+
+async function fetchThermalCache(){
+  if(thermalFetchPromise)return thermalFetchPromise;
+  thermalFetchPromise=(async()=>{
+    const d=parseJson(await exec('sh '+shq(SERVICE)+' webui thermal',15000));
+    data={services:d.services||[],files:d.files||[],zones:(d.zones||[]).sort((a,b)=>(parseInt(a.name.replace(/\D/g,''),10)||0)-(parseInt(b.name.replace(/\D/g,''),10)||0))};
+    const scanned=Number(d.scanned_at)||0;thermalLoadedAt=Number(d.cache_version)===2&&scanned?scanned*1000:0;
+    telemetry();
+    if(pageActive('thermal'))render();
+    return d;
+  })();
+  try{return await thermalFetchPromise}finally{thermalFetchPromise=null}
+}
+async function fetchScanStatus(){return parseJson(await exec('sh '+shq(SERVICE)+' webui scan_status',15000))}
+async function openThermal(){
+  if(thermalOpening)return;
+  thermalOpening=true;
+  try{
+    if(!thermalLoadedAt)$('list').innerHTML='<div class="empty">Memuat cache pemindaian...</div>';
+    await fetchThermalCache();
+    const status=await fetchScanStatus();
+    if(status.status==='running'||status.status==='starting'){setScanUI(true,status.phase);pollScan(false)}
+    else if(!thermalLoadedAt)startScan(false);
+  }catch(e){if(!thermalLoadedAt)$('list').innerHTML='<div class="empty">Gagal memuat cache: '+esc(e)+'</div>'}
+  finally{thermalOpening=false}
+}
 function setCat(name,button){cat=name;document.querySelectorAll('.chip').forEach(b=>b.classList.remove('active'));button.classList.add('active');render()}
-function items(){const q=$('search').value.toLowerCase().trim();if(cat==='service')return data.services.filter(x=>x.name.toLowerCase().includes(q));if(cat==='zone')return data.zones.filter(x=>(x.name+' '+x.type+' '+x.path).toLowerCase().includes(q));return data.files.filter(x=>x.category===cat&&x.path.toLowerCase().includes(q))}
-function row(x){if(cat==='service'){const on=x.status==='running';return `<article class="item ${on?'':'inactive'}"><div class="meta"><div class="title">${esc(x.name)}</div><div class="badges"><span class="badge ${on?'on':'off'}">${esc(x.status)}</span>${x.pid!=='-'?`<span class="badge">PID ${esc(x.pid)}</span>`:''}</div></div><button class="action ${on?'':'restore'}" data-kind="service" data-target="${esc(x.name)}" data-action="${on?'stop':'start'}">${on?'Stop':'Start'}</button></article>`}if(cat==='zone'){const off=x.disabled===1;return `<article class="item ${off?'inactive':''}"><div class="meta"><div class="title">${esc(x.type)} <span style="opacity:.6">(${esc(x.name)})</span></div><div class="path">${esc(x.path)}</div><div class="badges"><span class="badge ${off?'off':'on'}">${off?'DISABLED':'ACTIVE'}</span><span class="badge">${esc(x.temp)}</span></div></div><button class="action ${off?'restore':''}" ${x.controllable===0?'disabled':''} title="${x.controllable===0?'Kernel tidak menyediakan mode writable':''}" data-kind="zone" data-target="${esc(x.name)}" data-action="${off?'enable':'disable'}">${x.controllable===0?'Unsupported':off?'Enable':'Disable'}</button></article>`}const on=x.mounted===1;return `<article class="item ${on?'inactive':''}"><div class="meta"><div class="title">${esc(x.path.split('/').pop())}</div><div class="path">${esc(x.path)}</div><div class="badges"><span class="badge ${on?'off':'on'}">${on?'MOUNTED':'STOCK'}</span></div></div><button class="action ${on?'restore':''}" data-kind="mount" data-target="${esc(x.path)}" data-action="${on?'umount':'mount'}">${on?'Restore':'Disable'}</button></article>`}
+function items(){const q=$('search').value.toLowerCase().trim();if(cat==='service')return data.services.filter(x=>x.name.toLowerCase().includes(q));if(cat==='zone')return data.zones.filter(x=>(x.name+' '+x.type+' '+x.path+' '+(x.mode||'')).toLowerCase().includes(q));return data.files.filter(x=>x.category===cat&&x.path.toLowerCase().includes(q))}
+function zoneState(x){return x.state||(x.disabled===1?'disabled':x.disabled===0?'enabled':'unknown')}
+function row(x){
+  if(cat==='service'){
+    const on=x.status==='running';
+    return `<article class="item ${on?'':'inactive'}"><div class="meta"><div class="title">${esc(x.name)}</div><div class="badges"><span class="badge ${on?'on':'off'}">${esc(x.status)}</span>${x.pid!=='-'?`<span class="badge">PID ${esc(x.pid)}</span>`:''}</div></div><button class="action ${on?'':'restore'}" data-kind="service" data-target="${esc(x.name)}" data-action="${on?'stop':'start'}">${on?'Stop':'Start'}</button></article>`;
+  }
+  if(cat==='zone'){
+    const state=zoneState(x),off=state==='disabled',unknown=state==='unknown',controllable=x.controllable===1;
+    return `<article class="item ${off?'inactive':''}"><div class="meta"><div class="title">${esc(x.type)} <span style="opacity:.6">(${esc(x.name)})</span></div><div class="path">${esc(x.path)}</div><div class="badges"><span class="badge ${off?'off':unknown?'':'on'}">${off?'DISABLED':unknown?'UNKNOWN':'ACTIVE'}</span><span class="badge">${esc(x.temp)}</span>${x.mode?`<span class="badge">MODE ${esc(x.mode)}</span>`:''}</div></div><button class="action ${off?'restore':''}" ${controllable?'':'disabled'} title="${controllable?'':'Kernel tidak menyediakan mode writable'}" data-kind="zone" data-target="${esc(x.name)}" data-action="${off?'enable':'disable'}">${controllable?(off?'Enable':'Disable'):'Unsupported'}</button></article>`;
+  }
+  const on=x.mounted===1;
+  return `<article class="item ${on?'inactive':''}"><div class="meta"><div class="title">${esc(x.path.split('/').pop())}</div><div class="path">${esc(x.path)}</div><div class="badges"><span class="badge ${on?'off':'on'}">${on?'MOUNTED':'STOCK'}</span></div></div><button class="action ${on?'restore':''}" data-kind="mount" data-target="${esc(x.path)}" data-action="${on?'umount':'mount'}">${on?'Restore':'Disable'}</button></article>`;
+}
 function render(){
   clearTimeout(renderTimer);
   const token=++renderToken;
   renderTimer=setTimeout(()=>{
     if(token!==renderToken)return;
     const found=items();$('summary').textContent=found.length+' item ('+cat.toUpperCase()+')';
-    if(!found.length){$('list').innerHTML='<div class="empty">Tidak ada item yang cocok. Tekan Scan untuk memindai.</div>';return}
+    if(!scanRunning)setCacheInfo();
+    const allDisabled=cat==='zone'&&found.length&&found.every(x=>zoneState(x)==='disabled');
+    $('zoneNotice').hidden=!allDisabled;
+    if(allDisabled)$('zoneNotice').textContent=`Kernel melaporkan semua ${found.length} zona thermal dalam mode disabled. Ketuk Enable All untuk mengaktifkannya.`;
+    if(!found.length){$('list').innerHTML=thermalLoadedAt?'<div class="empty">Tidak ada item yang cocok.</div>':'<div class="empty">Belum ada cache pemindaian. Tekan Scan untuk memindai.</div>';return}
     const list=$('list'),chunk=30;let offset=0;list.innerHTML='';
     const append=()=>{if(token!==renderToken)return;list.insertAdjacentHTML('beforeend',found.slice(offset,offset+chunk).map(row).join(''));offset+=chunk;if(offset<found.length)requestAnimationFrame(append)};
     append();
   },80)
 }
-function busyState(on){busy=on;$('bulkOff').disabled=on;$('bulkOn').disabled=on;$('list').classList.toggle('busy',on)}
-function localUpdate(kind,target,action){if(kind==='service'){const x=data.services.find(i=>i.name===target);if(x)x.status=action==='stop'?'stopped':'running'}else if(kind==='mount'){const x=data.files.find(i=>i.path===target);if(x)x.mounted=action==='mount'?1:0}else{const x=data.zones.find(i=>i.name===target);if(x)x.disabled=action==='disable'?1:0}}
-async function runThermalJob(command,total){
-  busyState(true);
-  $('summary').textContent=`Menyiapkan ${total} aksi di background...`;
+function busyState(on){busy=on;$('bulkOff').disabled=on;$('bulkOn').disabled=on;$('list').classList.toggle('busy',on);syncScanButton()}
+function localUpdate(kind,target,action){if(kind==='service'){const x=data.services.find(i=>i.name===target);if(x)x.status=action==='stop'?'stopped':'running'}else if(kind==='mount'){const x=data.files.find(i=>i.path===target);if(x)x.mounted=action==='mount'?1:0}else{const x=data.zones.find(i=>i.name===target);if(x){x.disabled=action==='disable'?1:0;x.state=action==='disable'?'disabled':'enabled'}}}
+
+async function startScan(manual=false){
+  if(scanStarting||scanRunning)return;
+  scanStarting=true;scanRunning=true;syncScanButton();setCacheInfo('Memulai pemindaian...');
+  try{
+    const started=parseJson(await exec('sh '+shq(SERVICE)+' webui scan',15000));
+    setScanUI(true,started.phase||'services');
+    if(started.started===0&&started.status==='running')toast('Pemindaian sudah berjalan');
+    await pollScan(manual);
+  }catch(e){toast('Gagal memulai scan: '+e);setScanUI(false)}
+  finally{scanStarting=false;syncScanButton()}
+}
+async function pollScan(manual=false){
+  if(scanPollPromise)return scanPollPromise;
+  scanPollPromise=(async()=>{
+    for(let attempt=0;attempt<400;attempt++){
+      let status;
+      try{status=await fetchScanStatus()}catch(e){await sleep(700);continue}
+      if(status.status==='running'||status.status==='starting'){setScanUI(true,status.phase);await sleep(650);continue}
+      if(status.status==='error'){toast('Pemindaian gagal. Coba Scan lagi.');setScanUI(false);return}
+      await fetchThermalCache();setScanUI(false);
+      if(manual)toast('Pemindaian selesai');
+      return;
+    }
+    setScanUI(false);toast('Pemindaian terlalu lama; daftar cache tetap tersedia.');
+  })();
+  try{return await scanPollPromise}finally{scanPollPromise=null}
+}
+async function runThermalJob(command,total,kind,action,targets){
+  busyState(true);setCacheInfo(`Menyiapkan ${total} aksi di background...`);
   try{
     const started=parseJson(await exec(command,30000));
     if(!started.job)throw Error('ID job tidak diterima');
     let status;
     do{
-      await new Promise(resolve=>setTimeout(resolve,450));
+      await sleep(450);
       status=parseJson(await exec('sh '+shq(SERVICE)+' webui job '+shq(started.job),15000));
-      $('summary').textContent=`Proses background: ${status.completed}/${status.total}`;
+      setCacheInfo(`Aksi background: ${status.completed}/${status.total}`);
     }while(status.status==='running');
     if(status.status!=='done')throw Error(`Sebagian aksi gagal (${status.completed}/${status.total})`);
+    targets.forEach(target=>localUpdate(kind,target,action));telemetry();render();
     toast(`Selesai: ${status.completed} item`);
+    await startScan(false);
   }catch(e){toast('Aksi gagal: '+e)}
-  finally{busyState(false);loadThermal(false)}
+  finally{busyState(false);if(!scanRunning)setCacheInfo()}
 }
-function itemAction(button){
-  if(busy)return;
-  const {kind,target,action}=button.dataset;
-  runThermalJob('sh '+shq(SERVICE)+' webui '+kind+' '+shq(target)+' '+shq(action),1);
-}
+function itemAction(button){if(busy)return;const {kind,target,action}=button.dataset;runThermalJob('sh '+shq(SERVICE)+' webui '+kind+' '+shq(target)+' '+shq(action),1,kind,action,[target])}
 $('list').addEventListener('click',e=>{const b=e.target.closest('.action');if(b)itemAction(b)});
 function bulkAction(disable){
   if(busy)return;
   const all=items(),kind=cat==='service'?'service':cat==='zone'?'zone':'mount';
   const action=kind==='service'?(disable?'stop':'start'):kind==='zone'?(disable?'disable':'enable'):(disable?'mount':'umount');
-  const wanted=all.filter(x=>kind==='service'?(x.status==='running')===disable:kind==='zone'?(x.disabled===1)!==disable:(x.mounted===1)!==disable).map(x=>kind==='mount'?x.path:x.name);
+  const wanted=all.filter(x=>kind==='service'?(x.status==='running')===disable:kind==='zone'?(x.controllable===1&&(zoneState(x)==='disabled')!==disable):(x.mounted===1)!==disable).map(x=>kind==='mount'?x.path:x.name);
   if(!wanted.length){toast('Tidak ada item yang perlu diubah');return}
   if(disable&&!confirm(`Nonaktifkan ${wanted.length} item ${cat.toUpperCase()}? Perubahan dapat berdampak pada keselamatan perangkat.`))return;
-  runThermalJob('sh '+shq(SERVICE)+' webui bulk '+kind+' '+action+' '+wanted.map(shq).join(' '),wanted.length);
+  runThermalJob('sh '+shq(SERVICE)+' webui bulk '+kind+' '+action+' '+wanted.map(shq).join(' '),wanted.length,kind,action,wanted);
 }
 async function changeSetting(key,checked){try{await exec('sh '+shq(SERVICE)+' webui setting '+key+' '+(checked?'1':'0'),30000);toast(key+': '+(checked?'ON':'OFF'))}catch(e){toast('Gagal: '+e);loadHome(true)}}
 async function clearLogs(){try{await exec('sh '+shq(SERVICE)+' webui clear_log',15000);await loadHome(true);toast('Log dibersihkan')}catch(e){toast('Gagal: '+e)}}
